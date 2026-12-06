@@ -2944,4 +2944,3 @@ class Serialization:
         ):
             return np.dtype(np.uint64)
         return None
-
